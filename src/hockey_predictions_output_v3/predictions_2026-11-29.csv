@@ -1,0 +1,3 @@
+game_id,date,home_team_name,away_team_name,predicted_winner,p_predicted_winner,how_winner_wins,p_win_home,p_win_away,expected_goals_60_home,expected_goals_60_away,most_likely_reg_score,p_tie_after_60,predicted_final_score,top_5_final_scores,actual_final_score
+20271105000171,2026-11-29,HC Davos,HC Lugano,HC Davos,0.6307,di 2+ gol 39% · di 1 gol nei 60' 16% · ai supplementari/rigori 8%,0.6307,0.3693,3.339,2.348,3-2,0.1584,3-2,3-2 (5.6%); 3-1 (4.7%); 4-2 (4.6%); 2-3 (4.4%); 2-1 (4.2%),
+20271105000181,2026-11-29,ZSC Lions,HC Ajoie,ZSC Lions,0.732,di 2+ gol 52% · di 1 gol nei 60' 15% · ai supplementari/rigori 6%,0.732,0.268,3.989,2.113,3-2,0.1262,3-2,3-2 (5.0%); 4-2 (5.0%); 3-1 (4.7%); 4-1 (4.7%); 5-2 (4.0%),

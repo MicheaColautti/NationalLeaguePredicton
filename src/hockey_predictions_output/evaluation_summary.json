@@ -1,0 +1,38 @@
+{
+  "historic_matches": 2155,
+  "train": 1299,
+  "validation": 425,
+  "test": 431,
+  "features": [
+    "home_prior_games",
+    "home_gf_last5",
+    "home_ga_last5",
+    "home_win_last5",
+    "home_rest_days",
+    "away_prior_games",
+    "away_gf_last5",
+    "away_ga_last5",
+    "away_win_last5",
+    "away_rest_days",
+    "elo_diff_pre"
+  ],
+  "best_C": 10.0,
+  "best_H_win_days": null,
+  "best_poisson_alpha": 1.0,
+  "best_H_goals_days": 180.0,
+  "test_victory_metrics": {
+    "log_loss": 0.6723310140387533,
+    "brier": 0.23980892718596888,
+    "accuracy": 0.5870069605568445,
+    "roc_auc": 0.5862190037305244
+  },
+  "test_goal_metrics_60min": {
+    "poisson_deviance": 1.13376236329169,
+    "goals_mae": 1.3381560213901325
+  },
+  "test_exact_score_60_accuracy": 0.05568445475638051,
+  "test_exact_score_final_accuracy": 0.07424593967517401,
+  "test_final_score_evaluable_games": 431,
+  "last_historical_date": "2026-10-29",
+  "future_predictions": 230
+}

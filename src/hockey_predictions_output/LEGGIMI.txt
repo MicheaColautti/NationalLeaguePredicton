@@ -1,0 +1,22 @@
+NATIONAL LEAGUE — PROBABILITÀ VITTORIA E PUNTEGGI
+
+1. Metti NationalLeague_Prediction_Probabilities_and_Scores.ipynb accanto alla cartella national_league_data/ con ml_dataset.csv e matches.csv.
+2. Installa: pip install pandas numpy scipy scikit-learn matplotlib joblib nbformat shap
+3. Esegui le celle dall'alto verso il basso.
+4. Il notebook crea hockey_predictions_output/ con CSV test e futuro, grafici, coefficienti e modelli.
+
+Modelli:
+- Logistic Regression L2 per vittoria finale casa/ospite incl. OT/SO.
+- Due Poisson regressions per gol nei 60 minuti e una distribuzione di punteggi finali con correzione per OT/SO.
+- Elo calcolato solo dai risultati storici antecedenti.
+- Split cronologico, feature prepartita e validazione senza usare il test per tuning.
+
+Controllo sui CSV caricati in questa conversazione (con aggiornamento storico al 29 ottobre 2026):
+- 2.155 partite concluse con outcome e gol validi.
+- Test su 431 partite: logistic accuracy 58.70%; baseline accuracy 56.84%.
+- Punteggio esatto finale 7.42% (431 partite).
+- Poisson deviance test 1.133762 vs baseline 1.133646: il modello gol NON ha dimostrato un vantaggio sulla baseline.
+- Le statistiche individuali dei giocatori e dei portieri sono ancora vuote nei CSV caricati.
+- Aggiorna il dataset SIHF prima di prendere decisioni sulle gare reali.
+
+NOTA: Il punteggio piu' probabile potrebbe favorire una squadra diversa da quella con probabilita' di vittoria totale maggiore: il singolo punteggio e' solo uno tra molti scenari.

@@ -1,0 +1,161 @@
+﻿game_id,team_side,team_id,team_name,player_number,player,goals_against,saves,shots_against,saves_percentage,seconds_played,goals_against_average,penalty_in_minutes,row_type,player_id
+20271105000134,home,102126,SC Bern,30,Hughes Connor,3,27,30,90.0,65:00,2.77,0,data,329755
+20271105000134,home,102126,SC Bern,50,Von Burg Christof,0,0,0,,00:00,,0,data,308185
+20271105000134,away,103138,Fribourg-Gottéron,35,Waeber Ludovic,3,53,56,94.64,65:00,2.77,0,data,302526
+20271105000134,away,103138,Fribourg-Gottéron,1,Galley Loic,0,0,0,,00:00,,0,data,318567
+20271105000136,home,101151,HC Davos,29,Aeschlimann Sandro,1,20,21,95.24,60:00,1.0,0,data,150983
+20271105000136,home,101151,HC Davos,51,Hollenstein Luca,0,0,0,,00:00,,0,data,309536
+20271105000136,away,101152,HC Ambri-Piotta,30,Wüthrich Philip,3,5,8,62.5,22:18,8.07,0,data,304352
+20271105000136,away,101152,HC Ambri-Piotta,90,Senn Gilles,1,13,14,92.86,37:42,1.59,0,data,304441
+20271105000139,home,101150,HC Lugano,34,Schlegel Niklas,1,23,24,95.83,60:00,1.0,0,data,150500
+20271105000139,home,101150,HC Lugano,88,Mayer Robert,0,0,0,,00:00,,0,data,133922
+20271105000139,away,102127,SCL Tigers,39,Boltshauser Luca,2,31,33,93.94,57:52,2.07,0,data,151668
+20271105000139,away,102127,SCL Tigers,91,Meyer Robin,0,0,0,,00:00,,0,data,314763
+20271105000140,home,101144,EV Zug,31,Croce Mathieu,4,19,23,82.61,59:21,4.04,0,data,317633
+20271105000140,home,101144,EV Zug,30,Genoni Leonardo,0,0,0,,00:00,,0,data,108497
+20271105000140,away,101060,SC Rapperswil-Jona Lakers,60,Nyffeler Melvin,1,33,34,97.06,60:00,1.0,0,data,154513
+20271105000140,away,101060,SC Rapperswil-Jona Lakers,1,Kohler Nikita,0,0,0,,00:00,,0,data,321997
+20271105000135,home,102128,EHC Biel-Bienne,60,Östlund Viktor,3,38,41,92.68,64:45,2.78,0,data,323892
+20271105000135,home,102128,EHC Biel-Bienne,1,Scheu Florian,0,0,0,,00:00,,0,data,320026
+20271105000135,away,101139,ZSC Lions,40,Zumbühl Robin,3,26,29,89.66,63:31,2.83,0,data,159805
+20271105000135,away,101139,ZSC Lions,69,Grüter Lorin,0,0,0,,00:00,,0,data,314576
+20271105000020,home,101150,HC Lugano,34,Schlegel Niklas,3,19,22,86.36,57:09,3.15,0,data,150500
+20271105000020,home,101150,HC Lugano,88,Mayer Robert,0,0,0,,00:00,,0,data,133922
+20271105000020,away,102126,SC Bern,50,Von Burg Christof,2,26,28,92.86,60:00,2.0,0,data,308185
+20271105000020,away,102126,SC Bern,30,Hughes Connor,0,0,0,,00:00,,0,data,329755
+20271105000127,home,101152,HC Ambri-Piotta,30,Wüthrich Philip,3,21,24,87.5,60:00,3.0,0,data,304352
+20271105000127,home,101152,HC Ambri-Piotta,90,Senn Gilles,0,0,0,,00:00,,0,data,304441
+20271105000127,away,101150,HC Lugano,34,Schlegel Niklas,4,30,34,88.24,59:32,4.03,0,data,150500
+20271105000127,away,101150,HC Lugano,29,Beglieri Alessio,0,0,0,,00:00,,0,data,317820
+20271105000128,home,102126,SC Bern,30,Hughes Connor,7,16,23,69.57,44:24,9.46,2,data,329755
+20271105000128,home,102126,SC Bern,50,Von Burg Christof,1,8,9,88.89,15:36,3.85,0,data,308185
+20271105000128,away,101144,EV Zug,30,Genoni Leonardo,1,23,24,95.83,60:00,1.0,0,data,108497
+20271105000128,away,101144,EV Zug,31,Croce Mathieu,0,0,0,,00:00,,0,data,317633
+20271105000129,home,103140,Genève-Servette HC,38,Charlin Stéphane,2,35,37,94.59,60:00,2.0,0,data,310640
+20271105000129,home,103140,Genève-Servette HC,39,van Pottelberghe Joren,0,0,0,,00:00,,0,data,159242
+20271105000129,away,102128,EHC Biel-Bienne,60,Östlund Viktor,3,26,29,89.66,59:22,3.03,0,data,323892
+20271105000129,away,102128,EHC Biel-Bienne,35,Säteri Harri,0,0,0,,00:00,,0,data,340137
+20271105000130,home,101149,EHC Kloten,35,Fadani Davide,2,31,33,93.94,58:27,2.05,0,data,325067
+20271105000130,home,101149,EHC Kloten,50,Berra Reto,0,0,0,,00:00,,0,data,101791
+20271105000130,away,101139,ZSC Lions,30,Hrubec Simon,0,28,28,100.0,60:00,0.0,0,data,340150
+20271105000130,away,101139,ZSC Lions,40,Zumbühl Robin,0,0,0,,00:00,,0,data,159805
+20271105000131,home,101060,SC Rapperswil-Jona Lakers,74,Punnenovs Ivars,3,21,24,87.5,58:45,3.06,0,data,310134
+20271105000131,home,101060,SC Rapperswil-Jona Lakers,60,Nyffeler Melvin,0,0,0,,00:00,,0,data,154513
+20271105000131,away,103144,HC Ajoie,30,Keller Antoine,2,22,24,91.67,60:00,2.0,0,data,331383
+20271105000131,away,103144,HC Ajoie,29,Patenaude Noah,0,0,0,,00:00,,0,data,313518
+20271105000132,home,103141,Lausanne HC,33,Pasche Kevin,2,22,24,91.67,64:12,1.87,0,data,314896
+20271105000132,home,103141,Lausanne HC,70,Huet Ewan,0,0,0,,00:00,,0,data,320757
+20271105000132,away,101151,HC Davos,51,Hollenstein Luca,3,34,37,91.89,64:12,2.8,0,data,309536
+20271105000132,away,101151,HC Davos,29,Aeschlimann Sandro,0,0,0,,00:00,,0,data,150983
+20271105000120,home,103144,HC Ajoie,29,Patenaude Noah,4,30,34,88.24,60:00,4.0,0,data,313518
+20271105000120,home,103144,HC Ajoie,30,Keller Antoine,0,0,0,,00:00,,0,data,331383
+20271105000120,away,102126,SC Bern,50,Von Burg Christof,1,24,25,96.0,60:00,1.0,0,data,308185
+20271105000120,away,102126,SC Bern,33,Zurkirchen Sandro,0,0,0,,00:00,,0,data,145307
+20271105000121,home,102128,EHC Biel-Bienne,35,Säteri Harri,2,33,35,94.29,60:00,2.0,0,data,340137
+20271105000121,home,102128,EHC Biel-Bienne,60,Östlund Viktor,0,0,0,,00:00,,0,data,323892
+20271105000121,away,101149,EHC Kloten,50,Berra Reto,4,27,31,87.1,57:49,4.15,0,data,101791
+20271105000121,away,101149,EHC Kloten,35,Fadani Davide,0,0,0,,00:04,0.0,0,data,325067
+20271105000122,home,101151,HC Davos,29,Aeschlimann Sandro,3,33,36,91.67,64:09,2.81,0,data,150983
+20271105000122,home,101151,HC Davos,51,Hollenstein Luca,0,0,0,,00:00,,0,data,309536
+20271105000122,away,101060,SC Rapperswil-Jona Lakers,60,Nyffeler Melvin,3,36,39,92.31,65:00,2.77,0,data,154513
+20271105000122,away,101060,SC Rapperswil-Jona Lakers,74,Punnenovs Ivars,0,0,0,,00:00,,0,data,310134
+20271105000123,home,103138,Fribourg-Gottéron,35,Waeber Ludovic,1,22,23,95.65,57:31,1.04,0,data,302526
+20271105000123,home,103138,Fribourg-Gottéron,1,Galley Loic,0,0,0,,00:00,,0,data,318567
+20271105000123,away,103140,Genève-Servette HC,38,Charlin Stéphane,0,25,25,100.0,60:00,0.0,0,data,310640
+20271105000123,away,103140,Genève-Servette HC,39,van Pottelberghe Joren,0,0,0,,00:00,,0,data,159242
+20271105000125,home,101139,ZSC Lions,40,Zumbühl Robin,3,26,29,89.66,65:00,2.77,0,data,159805
+20271105000125,home,101139,ZSC Lions,69,Grüter Lorin,0,0,0,,00:00,,0,data,314576
+20271105000125,away,101152,HC Ambri-Piotta,90,Senn Gilles,3,30,33,90.91,64:42,2.78,0,data,304441
+20271105000125,away,101152,HC Ambri-Piotta,31,Jaafri-Hayani Nassim,0,0,0,,00:00,,0,data,319523
+20271105000126,home,101144,EV Zug,30,Genoni Leonardo,2,21,23,91.3,60:00,2.0,0,data,108497
+20271105000126,home,101144,EV Zug,31,Croce Mathieu,0,0,0,,00:00,,0,data,317633
+20271105000126,away,102127,SCL Tigers,39,Boltshauser Luca,3,35,38,92.11,57:34,3.13,0,data,151668
+20271105000126,away,102127,SCL Tigers,91,Meyer Robin,0,0,0,,00:00,,0,data,314763
+20271105000124,home,101150,HC Lugano,34,Schlegel Niklas,0,27,27,100.0,60:00,0.0,0,data,150500
+20271105000124,home,101150,HC Lugano,88,Mayer Robert,0,0,0,,00:00,,0,data,133922
+20271105000124,away,103141,Lausanne HC,33,Pasche Kevin,4,32,36,88.89,60:00,4.0,0,data,314896
+20271105000124,away,103141,Lausanne HC,70,Huet Ewan,0,0,0,,00:00,,0,data,320757
+20271105000133,home,102127,SCL Tigers,39,Boltshauser Luca,2,16,18,88.89,60:00,2.0,0,data,151668
+20271105000133,home,102127,SCL Tigers,91,Meyer Robin,0,0,0,,00:00,,0,data,314763
+20271105000133,away,103138,Fribourg-Gottéron,1,Galley Loic,3,19,22,86.36,58:06,3.1,0,data,318567
+20271105000133,away,103138,Fribourg-Gottéron,35,Waeber Ludovic,0,0,0,,00:00,,0,data,302526
+20271105000024,home,103138,Fribourg-Gottéron,35,Waeber Ludovic,1,25,26,96.15,60:00,1.0,0,data,302526
+20271105000024,home,103138,Fribourg-Gottéron,1,Galley Loic,0,0,0,,00:00,,0,data,318567
+20271105000024,away,101151,HC Davos,29,Aeschlimann Sandro,2,31,33,93.94,58:13,2.06,0,data,150983
+20271105000024,away,101151,HC Davos,1,Solèr Laurin,0,0,0,,00:00,,0,data,316491
+20271105000113,home,101152,HC Ambri-Piotta,90,Senn Gilles,3,27,30,90.0,65:00,2.77,0,data,304441
+20271105000113,home,101152,HC Ambri-Piotta,31,Jaafri-Hayani Nassim,0,0,0,,00:00,,0,data,319523
+20271105000113,away,102128,EHC Biel-Bienne,35,Säteri Harri,3,38,41,92.68,65:00,2.77,0,data,340137
+20271105000113,away,102128,EHC Biel-Bienne,60,Östlund Viktor,0,0,0,,00:00,,0,data,323892
+20271105000114,home,102126,SC Bern,50,Von Burg Christof,3,22,25,88.0,59:50,3.01,0,data,308185
+20271105000114,home,102126,SC Bern,30,Hughes Connor,0,0,0,,00:00,,0,data,329755
+20271105000114,away,101139,ZSC Lions,30,Hrubec Simon,1,32,33,96.97,60:00,1.0,0,data,340150
+20271105000114,away,101139,ZSC Lions,40,Zumbühl Robin,0,0,0,,00:00,,0,data,159805
+20271105000116,home,101149,EHC Kloten,50,Berra Reto,4,17,21,80.95,60:00,4.0,0,data,101791
+20271105000116,home,101149,EHC Kloten,35,Fadani Davide,0,0,0,,00:00,,0,data,325067
+20271105000116,away,103144,HC Ajoie,30,Keller Antoine,6,25,31,80.65,59:17,6.07,0,data,331383
+20271105000116,away,103144,HC Ajoie,1,Wolf Tim,0,0,0,,00:00,,0,data,149134
+20271105000117,home,101060,SC Rapperswil-Jona Lakers,60,Nyffeler Melvin,2,13,15,86.67,60:07,2.0,0,data,154513
+20271105000117,home,101060,SC Rapperswil-Jona Lakers,74,Punnenovs Ivars,0,0,0,,00:00,,0,data,310134
+20271105000117,away,103140,Genève-Servette HC,38,Charlin Stéphane,1,22,23,95.65,60:07,1.0,0,data,310640
+20271105000117,away,103140,Genève-Servette HC,39,van Pottelberghe Joren,0,0,0,,00:00,,0,data,159242
+20271105000118,home,103141,Lausanne HC,33,Pasche Kevin,4,12,16,75.0,31:23,7.65,0,data,314896
+20271105000118,home,103141,Lausanne HC,70,Huet Ewan,5,15,20,75.0,28:37,10.48,0,data,320757
+20271105000118,away,102127,SCL Tigers,91,Meyer Robin,3,23,26,88.46,60:00,3.0,0,data,314763
+20271105000118,away,102127,SCL Tigers,39,Boltshauser Luca,0,0,0,,00:00,,0,data,151668
+20271105000119,home,101144,EV Zug,30,Genoni Leonardo,2,25,27,92.59,60:00,2.0,0,data,108497
+20271105000119,home,101144,EV Zug,31,Croce Mathieu,0,0,0,,00:00,,0,data,317633
+20271105000119,away,101150,HC Lugano,88,Mayer Robert,7,30,37,81.08,60:00,7.0,0,data,133922
+20271105000119,away,101150,HC Lugano,34,Schlegel Niklas,0,0,0,,00:00,,0,data,150500
+20271105000107,home,102126,SC Bern,30,Hughes Connor,1,19,20,95.0,63:20,0.95,0,data,329755
+20271105000107,home,102126,SC Bern,50,Von Burg Christof,0,0,0,,00:00,,0,data,308185
+20271105000107,away,101150,HC Lugano,34,Schlegel Niklas,2,26,28,92.86,63:20,1.89,0,data,150500
+20271105000107,away,101150,HC Lugano,88,Mayer Robert,0,0,0,,00:00,,0,data,133922
+20271105000109,home,103140,Genève-Servette HC,39,van Pottelberghe Joren,4,27,31,87.1,58:40,4.09,0,data,159242
+20271105000109,home,103140,Genève-Servette HC,38,Charlin Stéphane,0,0,0,,00:00,,0,data,310640
+20271105000109,away,101139,ZSC Lions,30,Hrubec Simon,1,22,23,95.65,60:00,1.0,0,data,340150
+20271105000109,away,101139,ZSC Lions,40,Zumbühl Robin,0,0,0,,00:00,,0,data,159805
+20271105000106,home,101152,HC Ambri-Piotta,30,Wüthrich Philip,0,22,22,100.0,60:00,0.0,0,data,304352
+20271105000106,home,101152,HC Ambri-Piotta,31,Jaafri-Hayani Nassim,0,0,0,,00:00,,0,data,319523
+20271105000106,away,103144,HC Ajoie,1,Wolf Tim,3,26,29,89.66,60:00,3.0,0,data,149134
+20271105000106,away,103144,HC Ajoie,30,Keller Antoine,0,0,0,,00:00,,0,data,331383
+20271105000108,home,102128,EHC Biel-Bienne,35,Säteri Harri,0,30,30,100.0,60:00,0.0,0,data,340137
+20271105000108,home,102128,EHC Biel-Bienne,60,Östlund Viktor,0,0,0,,00:00,,0,data,323892
+20271105000108,away,101144,EV Zug,31,Croce Mathieu,5,26,31,83.87,60:00,5.0,0,data,317633
+20271105000108,away,101144,EV Zug,30,Genoni Leonardo,0,0,0,,00:00,,0,data,108497
+20271105000110,home,101149,EHC Kloten,35,Fadani Davide,2,25,27,92.59,58:40,2.05,0,data,325067
+20271105000110,home,101149,EHC Kloten,50,Berra Reto,0,0,0,,00:00,,0,data,101791
+20271105000110,away,101060,SC Rapperswil-Jona Lakers,60,Nyffeler Melvin,1,25,26,96.15,60:00,1.0,0,data,154513
+20271105000110,away,101060,SC Rapperswil-Jona Lakers,74,Punnenovs Ivars,0,0,0,,00:00,,0,data,310134
+20271105000111,home,103141,Lausanne HC,33,Pasche Kevin,0,33,33,100.0,60:00,0.0,0,data,314896
+20271105000111,home,103141,Lausanne HC,70,Huet Ewan,0,0,0,,00:00,,0,data,320757
+20271105000111,away,103138,Fribourg-Gottéron,35,Waeber Ludovic,1,34,35,97.14,58:36,1.02,0,data,302526
+20271105000111,away,103138,Fribourg-Gottéron,1,Galley Loic,0,0,0,,00:00,,0,data,318567
+20271105000112,home,102127,SCL Tigers,39,Boltshauser Luca,3,26,29,89.66,64:15,2.8,0,data,151668
+20271105000112,home,102127,SCL Tigers,91,Meyer Robin,0,0,0,,00:00,,0,data,314763
+20271105000112,away,101151,HC Davos,29,Aeschlimann Sandro,2,31,33,93.94,64:15,1.87,0,data,150983
+20271105000112,away,101151,HC Davos,51,Hollenstein Luca,0,0,0,,00:00,,0,data,309536
+20271105000099,home,103144,HC Ajoie,30,Keller Antoine,0,39,39,100.0,60:00,0.0,0,data,331383
+20271105000099,home,103144,HC Ajoie,29,Patenaude Noah,0,0,0,,00:00,,0,data,313518
+20271105000099,away,103140,Genève-Servette HC,38,Charlin Stéphane,5,23,28,82.14,60:00,5.0,0,data,310640
+20271105000099,away,103140,Genève-Servette HC,39,van Pottelberghe Joren,0,0,0,,00:00,,0,data,159242
+20271105000100,home,101151,HC Davos,29,Aeschlimann Sandro,4,38,42,90.48,60:00,4.0,0,data,150983
+20271105000100,home,101151,HC Davos,51,Hollenstein Luca,0,0,0,,00:00,,0,data,309536
+20271105000100,away,102126,SC Bern,30,Hughes Connor,1,32,33,96.97,60:00,1.0,0,data,329755
+20271105000100,away,102126,SC Bern,50,Von Burg Christof,0,0,0,,00:00,,0,data,308185
+20271105000101,home,103138,Fribourg-Gottéron,1,Galley Loic,3,25,28,89.29,60:00,3.0,0,data,318567
+20271105000101,home,103138,Fribourg-Gottéron,35,Waeber Ludovic,0,0,0,,00:00,,0,data,302526
+20271105000101,away,102128,EHC Biel-Bienne,35,Säteri Harri,6,20,26,76.92,60:00,6.0,0,data,340137
+20271105000101,away,102128,EHC Biel-Bienne,60,Östlund Viktor,0,0,0,,00:00,,0,data,323892
+20271105000102,home,101060,SC Rapperswil-Jona Lakers,74,Punnenovs Ivars,3,31,34,91.18,60:00,3.0,0,data,310134
+20271105000102,home,101060,SC Rapperswil-Jona Lakers,60,Nyffeler Melvin,0,0,0,,00:00,,0,data,154513
+20271105000102,away,101152,HC Ambri-Piotta,90,Senn Gilles,5,27,32,84.38,59:41,5.03,0,data,304441
+20271105000102,away,101152,HC Ambri-Piotta,31,Jaafri-Hayani Nassim,0,0,0,,00:00,,0,data,319523
+20271105000103,home,101150,HC Lugano,88,Mayer Robert,5,14,19,73.68,57:04,5.26,0,data,133922
+20271105000103,home,101150,HC Lugano,34,Schlegel Niklas,0,0,0,,00:00,,0,data,150500
+20271105000103,away,101149,EHC Kloten,35,Fadani Davide,2,43,45,95.56,60:00,2.0,0,data,325067
+20271105000103,away,101149,EHC Kloten,50,Berra Reto,0,0,0,,00:00,,0,data,101791
+20271105000104,home,101139,ZSC Lions,40,Zumbühl Robin,2,21,23,91.3,60:00,2.0,0,data,159805
+20271105000104,home,101139,ZSC Lions,69,Grüter Lorin,0,0,0,,00:00,,0,data,314576
+20271105000104,away,102127,SCL Tigers,91,Meyer Robin,3,33,36,91.67,56:38,3.18,0,data,314763
+20271105000104,away,102127,SCL Tigers,39,Boltshauser Luca,0,0,0,,00:00,,0,data,151668
